@@ -1,0 +1,167 @@
+2025/08/13 19:21:53 数据库连接成功
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.058ms] [34;1m[rows:-][0m SELECT count(*) FROM sqlite_master WHERE type='table' AND name="thyroid_tests"
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.092ms] [34;1m[rows:2][0m SELECT sql FROM sqlite_master WHERE type IN ("table","index") AND tbl_name = "thyroid_tests" AND sql IS NOT NULL order by type = "table" desc
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.026ms] [34;1m[rows:-][0m SELECT * FROM `thyroid_tests` LIMIT 1
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.022ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.021ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.268ms] [34;1m[rows:0][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.074ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.213ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.483ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.033ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.031ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.212ms] [34;1m[rows:2][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.062ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.110ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.463ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.087ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.031ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.206ms] [34;1m[rows:2][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.062ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.113ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.381ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.029ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.040ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.217ms] [34;1m[rows:2][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.056ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.114ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.423ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.038ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.030ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.211ms] [34;1m[rows:2][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.062ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.121ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.445ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.029ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.028ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[1.293ms] [34;1m[rows:2][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.219ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.278ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.484ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.057ms] [34;1m[rows:1][0m PRAGMA foreign_keys
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.038ms] [34;1m[rows:-][0m SELECT sql FROM sqlite_master WHERE type = "table" AND tbl_name = "thyroid_tests" AND name = "thyroid_tests"
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.232ms] [34;1m[rows:2][0m CREATE TABLE `thyroid_tests__temp`  (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`test_date` datetime NOT NULL,`tsh` decimal(10,3),`ft3` decimal(10,3),`ft4` decimal(10,3),`t3` decimal(10,3),`t4` decimal(10,3),`anti_tpo` decimal(10,3),`tr_ab` decimal(10,3),`notes` text,`medication` text)
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.062ms] [34;1m[rows:2][0m INSERT INTO `thyroid_tests__temp`(`id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication`) SELECT `id`,`created_at`,`updated_at`,`deleted_at`,`test_date`,`tsh`,`ft3`,`ft4`,`t3`,`t4`,`anti_tpo`,`tr_ab`,`notes`,`medication` FROM `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.146ms] [34;1m[rows:2][0m DROP TABLE `thyroid_tests`
+
+2025/08/13 19:21:53 [32m
+[0m[33m[0.820ms] [34;1m[rows:2][0m ALTER TABLE `thyroid_tests__temp` RENAME TO `thyroid_tests`
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[0.050ms] [34;1m[rows:-][0m SELECT count(*) FROM sqlite_master WHERE type = "index" AND tbl_name = "thyroid_tests" AND name = "idx_thyroid_tests_deleted_at"
+
+2025/08/13 19:21:53 [32m/root/projects/healthy/backend/database/database.go:30
+[0m[33m[2.526ms] [34;1m[rows:2][0m CREATE INDEX `idx_thyroid_tests_deleted_at` ON `thyroid_tests`(`deleted_at`)
+2025/08/13 19:21:53 数据表迁移完成
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] POST   /api/v1/thyroid/tests     --> healthy-backend/controllers.CreateThyroidTest (4 handlers)
+[GIN-debug] GET    /api/v1/thyroid/tests     --> healthy-backend/controllers.GetThyroidTests (4 handlers)
+[GIN-debug] GET    /api/v1/thyroid/tests/:id --> healthy-backend/controllers.GetThyroidTest (4 handlers)
+[GIN-debug] PUT    /api/v1/thyroid/tests/:id --> healthy-backend/controllers.UpdateThyroidTest (4 handlers)
+[GIN-debug] DELETE /api/v1/thyroid/tests/:id --> healthy-backend/controllers.DeleteThyroidTest (4 handlers)
+[GIN-debug] GET    /api/v1/thyroid/references --> healthy-backend/controllers.GetThyroidReferences (4 handlers)
+[GIN-debug] GET    /api/v1/thyroid/trends    --> healthy-backend/controllers.GetThyroidTrends (4 handlers)
+[GIN-debug] GET    /health                   --> healthy-backend/routes.SetupRoutes.func1 (4 handlers)
+2025/08/13 19:21:53 甲功七项可视化工具后端服务启动中...
+2025/08/13 19:21:53 服务地址: http://localhost:8080
+2025/08/13 19:21:53 健康检查: http://localhost:8080/health
+2025/08/13 19:21:53 API文档: http://localhost:8080/api/v1/thyroid/references
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025/08/13 19:21:53 服务器启动失败:listen tcp :8080: bind: address already in use
+exit status 1
